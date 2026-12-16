@@ -992,6 +992,6 @@
  ],
  "mapping": "explicit block map (recut_map.py)",
  "tail_note": "last file extended to the end of the master; the tail after the children's last word (0.59 s) is silence",
- "note": "stream copy from the stereo master, each file cut from the measured end of the previous one",
+ "note": "stream copy from the stereo master on the same boundaries; sum of file durations is 794.487 s vs master range 794.540 s (-0.053) because each stream copy rounds to mp3 frame boundaries; the 64k set is exact",
  "total_duration": 794.46
 }
