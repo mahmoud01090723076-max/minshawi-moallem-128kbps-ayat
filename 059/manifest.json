@@ -275,7 +275,8 @@
    "kids": [
     801.24,
     812.51
-   ]
+   ],
+   "needs_map": true
   },
   {
    "ayah": 17,
@@ -406,6 +407,19 @@
    ]
   }
  ],
+ "explicit_map": {
+  "note": "block map set by hand: the block at 763.3 s has an empty transcript (NEEDS_MAP) and the DP had assigned it to v15; it is the start of v16",
+  "verses": {
+   "15": [
+    37,
+    38
+   ],
+   "16": [
+    39,
+    40
+   ]
+  }
+ },
  "note": "stream copy from the stereo master, each file cut from the measured end of the previous one",
  "total_duration": 1064.699
 }
