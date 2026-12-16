@@ -11,7 +11,7 @@
  "units": 60,
  "blocks": 30,
  "range_start": 0.0,
- "range_end": 294.24,
+ "range_end": 294.721,
  "ayahs": [
   {
    "ayah": 0,
@@ -472,9 +472,9 @@
   {
    "ayah": 29,
    "file": "081_029.mp3",
-   "start": 267.96,
-   "end": 294.24,
-   "duration": 26.28,
+   "start": 267.966,
+   "end": 294.721,
+   "duration": 26.749,
    "sim": 0.875,
    "sheikh": [
     268.35,
@@ -487,5 +487,5 @@
   }
  ],
  "note": "stream copy from the stereo master, each file cut from the measured end of the previous one",
- "total_duration": 294.243
+ "total_duration": 294.713
 }
