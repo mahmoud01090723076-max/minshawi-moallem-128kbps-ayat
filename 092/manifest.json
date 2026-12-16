@@ -354,7 +354,8 @@
    "pinned_boundary": {
     "time": 224.75,
     "reason": "recording order is A20 A21 K20 K21. file = A20 + K20: cut between A20 and A21 pinned in the verified silence 224.45-225.04 (-49.0 dB); the join to K20 is the verified silence 227.63-227.87 (-44.8 dB)"
-   }
+   },
+   "note": "assembled from two non-adjacent chunks of the master: [217.50-224.75] = A20 (sheikh, ayah 20) + [227.80-235.00] = K20 (children repeating ayah 20). The chunk in between, 224.75-227.80, is A21 (sheikh reciting ayah 21) and lives in 092_021.mp3. The file is NOT continuous audio: it jumps 224.75 -> 227.80, both edges inside verified silence."
   },
   {
    "ayah": 21,
@@ -385,11 +386,12 @@
    "pinned_boundary": {
     "time": 235.0,
     "reason": "cut between K20 and K21 pinned in the verified silence 234.69-235.29 (-50.4 dB)"
-   }
+   },
+   "note": "assembled from two non-adjacent chunks of the master: [224.75-227.80] = A21 (sheikh, ayah 21) + [235.00-238.08] = K21 (children repeating ayah 21). The chunk in between, 227.80-235.00, is K20 (children repeating ayah 20) and lives in 092_020.mp3. The file is NOT continuous audio: it jumps 227.80 -> 235.00, both edges inside verified silence."
   }
  ],
  "ayah_count_real": 21,
- "note": "stream copy from the stereo master, cut on mp3 frame boundaries; a split file joined from two chunks carries `segments` and two extra frame-aligned edges",
+ "note": "ayahs 20+21 split by reassembly (source order A20 A21 K20 K21): 092_020 = A20+K20, 092_021 = A21+K21. Both files carry `segments` and are joined from two non-adjacent chunks, so their audio is not continuous; all four edges sit in verified silence (224.45-225.04 at -49.0 dB, 227.63-227.87 at -44.8 dB, 234.69-235.29 at -50.4 dB).",
  "total_duration": 238.184,
  "files_expected": 22
 }
