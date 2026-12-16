@@ -4,7 +4,7 @@
  "bitrate": "128k",
  "channels": 2,
  "sample_rate": 44100,
- "source": "/tmp/src/108-.mp3",
+ "source": "/downloads/src/108.mp3",
  "teacher_repeat": true,
  "pitch_adult_hz": 190.8,
  "pitch_kids_hz": 379.7,
@@ -70,5 +70,6 @@
    ]
   }
  ],
- "note": "stream copy from the stereo master on the same boundaries"
+ "note": "stream copy from the stereo master, each file cut from the measured end of the previous one",
+ "total_duration": 38.583
 }
