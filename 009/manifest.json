@@ -1,8 +1,8 @@
 {
  "surah": 9,
  "ayah_count": 129,
- "bitrate": "64k",
- "channels": 1,
+ "bitrate": "128k",
+ "channels": 2,
  "sample_rate": 44100,
  "source": "/home/sandbox/work/src/009-.mp3",
  "teacher_repeat": true,

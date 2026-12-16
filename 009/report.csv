@@ -127,3 +127,4 @@ boundary,time,level_db,silence_s,status,note
 126,6162.94,-33.3,0.0,PASS,
 127,6215.92,-30.9,0.0,PASS,
 128,6252.03,-32.0,0.0,PASS,
+# metadata fix (2026-12-16): manifest bitrate 64k -> 128k and channels 1 -> 2. The 129 files in this folder are mp3 128k stereo 44100 (ffprobe on every file); the manifest was a verbatim copy of the 64k repo manifest.
