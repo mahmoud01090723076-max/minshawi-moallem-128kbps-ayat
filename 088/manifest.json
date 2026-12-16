@@ -438,6 +438,7 @@
    ]
   }
  ],
+ "units_source": "regenerated during the audit: segment.py on the master (uploaded folder had no units.json)",
  "note": "stream copy from the stereo master, each file cut from the measured end of the previous one",
  "total_duration": 269.871
 }
