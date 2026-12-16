@@ -75,7 +75,10 @@ def main():
     if man.get("bitrate") == "128k":
         for ay in man["ayahs"]:
             d = probe(os.path.join(a.build, ay["file"]))
+            # a file joined from two chunks has two extra frame-aligned edges,
+            # so a reassembled file may sit one more frame per extra edge away
             ftol = 0.15 if ay is man["ayahs"][-1] else 0.07
+            ftol += 2 * (len(ay.get("segments") or [1]) - 1) * (1152.0 / 44100.0)
             if d < (ay["end"] - ay["start"]) - ftol or d > (ay["end"] - ay["start"]) + ftol:
                 fails.append("%s 128k duration %.3f outside frame tolerance of %.3f" % (ay["file"], d, ay["end"] - ay["start"]))
     print("duration gate: %d files, sum %.3f vs range %.3f" % (len(man["ayahs"]), total, span))

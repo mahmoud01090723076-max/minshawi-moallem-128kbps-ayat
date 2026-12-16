@@ -19,4 +19,4 @@ boundary,time,level_db,silence_s,status,note
 18,186.49,-39.3,0.34,PASS,
 19,199.57,-41.5,0.38,PASS,
 20,217.5,-43.9,0.3,PASS,
-# MERGE_BLOCKS 092: ayahs 20+21 in one teaching block (sheikh 20,21 then children 20,21; internal silences at 224.72 s and 235.00 s but order A A K K, so no contiguous per-ayah split). File 092_020.mp3 holds both. Gate override: gates run against a merged 20-entry text -> 21 files expected.
+21,224.75,-49.0,0.6,PASS,PINNED split of ayahs 20+21 (A20 -> A21)
